@@ -20,6 +20,6 @@ from django.conf import settings
 from django.conf.urls.static import static
 
 urlpatterns = [
-    path('BringmycareAdmin/admin/', admin.site.urls),
-    path('BringmycareAdmin/',include('Admins.urls')),
+    path('/admin/', admin.site.urls),
+    path('/',include('Admins.urls')),
 ]+ static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
