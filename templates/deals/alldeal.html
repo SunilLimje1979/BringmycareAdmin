@@ -223,7 +223,7 @@
                 dealCards.forEach(card => {
                     card.addEventListener('click', function() {
                         const dealId = this.getAttribute('data-deal-id');
-                        fetch(`/DrishtisAdmin/get_deal_details/${dealId}`) // Adjust URL as necessary
+                        fetch(`/BringmycareAdmin/get_deal_details/${dealId}`) // Adjust URL as necessary
                             .then(response => response.text())
                             .then(html => {
                                 document.getElementById('getdealdetails').innerHTML = html;

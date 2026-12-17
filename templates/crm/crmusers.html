@@ -145,7 +145,7 @@
                 userCards.forEach(card => {
                     card.addEventListener('click', function() {
                         const userId = this.getAttribute('data-user-id');
-                        fetch(`/DrishtisAdmin/get_crmuser_details/${userId}`)
+                        fetch(`/BringmycareAdmin/get_crmuser_details/${userId}`)
                             .then(response => response.text())
                             .then(html => {
                                 document.getElementById('getuserdetails').innerHTML = html;

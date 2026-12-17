@@ -227,7 +227,7 @@
                 card.addEventListener('click', function() {
                     const laboratoryId = this.getAttribute('data-laboratory-id');
                     //const laboratory_token = this.getAttribute('data-laboratory-token');
-                    fetch(`/DrishtisAdmin/get_laboratory_details/${laboratoryId}`) // Adjust URL as necessary
+                    fetch(`/BringmycareAdmin/get_laboratory_details/${laboratoryId}`) // Adjust URL as necessary
                         .then(response => response.text())
                         .then(html => {
                             document.getElementById('getlaboratorydetails').innerHTML = html;

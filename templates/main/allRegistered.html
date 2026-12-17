@@ -154,7 +154,7 @@
                     const doctorId = this.getAttribute('data-doctor-id');
                     
                     // Make an AJAX request with the doctor ID
-                    fetch(`/DrishtisAdmin/get_doctor_details/${doctorId}`)
+                    fetch(`/BringmycareAdmin/get_doctor_details/${doctorId}`)
                         .then(response => response.text())
                         .then(html => {
                             getdoctordetails.innerHTML = html;

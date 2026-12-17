@@ -227,7 +227,7 @@
                 card.addEventListener('click', function() {
                     const pharmacyId = this.getAttribute('data-pharmacy-id');
                     //const pharmacy_token = this.getAttribute('data-pharmacy-token');
-                    fetch(`/DrishtisAdmin/get_pharmacy_details/${pharmacyId}`) // Adjust URL as necessary
+                    fetch(`/BringmycareAdmin/get_pharmacy_details/${pharmacyId}`) // Adjust URL as necessary
                         .then(response => response.text())
                         .then(html => {
                             document.getElementById('getpharmacydetails').innerHTML = html;
